@@ -102,3 +102,16 @@ Gets a table of all crew currently occupying a room cell on a given ship. Only g
 
 **Return:** A table containing all retrieved crew.
 
+***
+
+### `get_adjacent_rooms`
+
+Gets a table of all rooms adjacent to the given room.
+
+**Parameters:**
+* `shipId` - The ID of the ship to retrieve rooms from.
+* `roomId` - The ID of the given room.
+* `diagonals` (optional) - If `true`, rooms which are diagonally adjacent to the given room will also be retrieved. `false` by default.
+
+**Return:** A table where the keys are the IDs of all rooms adjacent to the given room.
+
