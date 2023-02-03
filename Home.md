@@ -48,7 +48,9 @@ Can be used with weapon or drone blueprints. Equipment with these tags will prov
 
 # LUA Utility Functions
 
-### `mods.vertexutil.vter`
+All utility functions belong to the `mods.vertexutil` table. To call them, use `mods.vertexutil.function_name(args)`.
+
+### `vter`
 
 Generic iterator for C vectors.
 
@@ -66,7 +68,7 @@ end
 
 ***
 
-### `mods.vertexutil.under_mind_system`
+### `under_mind_system`
 
 Checks if a crew member is being mind controlled by a ship's mind control system (NOT if being mind controlled by a weapon).
 
@@ -77,7 +79,7 @@ Checks if a crew member is being mind controlled by a ship's mind control system
 
 ***
 
-### `mods.vertexutil.can_be_mind_controlled`
+### `can_be_mind_controlled`
 
 Checks if a crew member is currently able to be mind controlled.
 
@@ -88,7 +90,7 @@ Checks if a crew member is currently able to be mind controlled.
 
 ***
 
-### `mods.vertexutil.get_ship_crew_point`
+### `get_ship_crew_point`
 
 Gets a table of all crew currently occupying a room cell on a given ship. Only gets crew owned by the given ship.
 
