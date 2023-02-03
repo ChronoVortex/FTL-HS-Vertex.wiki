@@ -142,7 +142,7 @@ local retrivedValue = mods.vertexutil.crew_data(crewmem).arbitraryValue
 Show the tutorial arrow.
 
 **Parameters:**
-* `dir` - The direction the arrow should point. Use `0` for right, `1` for down, `2` for left and `3` for right.
+* `dir` - The direction the arrow should point. Use `0` for right, `1` for down, `2` for left and `3` for up.
 * `x` - X coordinate to show the arrow at.
 * `y` - Y coordinate to show the arrow at.
 
