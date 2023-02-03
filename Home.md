@@ -50,6 +50,8 @@ Can be used with weapon or drone blueprints. Equipment with these tags will prov
 
 All utility functions belong to the `mods.vertexutil` table. To call them, use `mods.vertexutil.function_name(args)`.
 
+***
+
 ### `vter`
 
 Generic iterator for C vectors.
@@ -115,3 +117,20 @@ Gets a table of all rooms adjacent to the given room.
 
 **Return:** A table where the keys are the IDs of all rooms adjacent to the given room.
 
+***
+
+### `crew_data`
+
+Gets a table of persistent data for a given crew member.
+
+**Parameters:**
+* `crewmember` - The crew member to get the table for.
+
+**Return:** The crew data table.
+
+**Example:** Save an arbitrary data value to a player crew member and retrieve it.
+```lua
+local crewmem = Hyperspace.ships.player.vCrewList[0]
+mods.vertexutil.crew_data(crewmem).arbitraryValue = 10
+local retrivedValue = mods.vertexutil.crew_data(crewmem).arbitraryValue
+```
