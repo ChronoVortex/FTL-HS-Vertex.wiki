@@ -29,3 +29,17 @@ Can be used with weapon or drone blueprints. Equipment with these tags will prov
 * `needsPower` - If `true`, the equipment must be powered to provide this effect. Otherwise it will provide the effect while equipped.
 
 **Example:** A weapon or drone with these tags will always increase shield recharge speed by 50% while equipped and improve weapon cooldown by 15% while powered.
+```xml
+<augEffects>
+    <augEffect effect="SHIELD_RECHARGE" amount="0.5" needsPower="false"/>
+    <augEffect effect="AUTO_COOLDOWN" amount="0.15" needsPower="true"/>
+</augEffects>
+```
+
+**Additional Notes:** The following augment effects do not function correctly with these tags.
+* NANOBOT_DEFENSE_SYSTEM
+* FTL_JUMPER_GOOD
+* EXPLOSIVE_REPLICATOR
+* O2_MASKS
+* SLUG_GEL
+* FIRE_EXTINGUISHERS
