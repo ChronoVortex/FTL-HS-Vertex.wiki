@@ -43,3 +43,60 @@ Can be used with weapon or drone blueprints. Equipment with these tags will prov
 * O2_MASKS
 * SLUG_GEL
 * FIRE_EXTINGUISHERS
+
+***
+
+# LUA Utility Functions
+
+### `mods.vertexutil.vter`
+
+Generic iterator for C vectors.
+
+**Parameters:**
+* `cvec` - The vector to iterate over.
+
+**Return:** An iterator for the vector.
+
+**Example:** Printing the names of all player crew.
+```lua
+for crew in mods.vertexutil.vter(Hyperspace.ships.player.vCrewList) do
+    print(crew:GetName())
+end
+```
+
+***
+
+### `mods.vertexutil.under_mind_system`
+
+Checks if a crew member is being mind controlled by a ship's mind control system (NOT if being mind controlled by a weapon).
+
+**Parameters:**
+* `crewmem` - The crew member to check.
+
+**Return:** `true` if being mind controlled by a system, `false` if not.
+
+***
+
+### `mods.vertexutil.can_be_mind_controlled`
+
+Checks if a crew member is currently able to be mind controlled.
+
+**Parameters:**
+* `crewmem` - The crew member to check.
+
+**Return:** `true` if able to be mind controlled, `false` if not.
+
+***
+
+### `mods.vertexutil.get_ship_crew_point`
+
+Gets a table of all crew currently occupying a room cell on a given ship. Only gets crew owned by the given ship.
+
+**Parameters:**
+* `shipManager` - The ship to retrieve crew from.
+* `x` - X coordinate of the room cell to retrieve crew from.
+* `y` - Y coordinate of the room cell to retrieve crew from.
+* `maxCount` (optional) - The maximum number of crew to retrieve. Maximum is unlimited if unspecified.
+
+**Return:** A table containing all retrieved crew.
+
