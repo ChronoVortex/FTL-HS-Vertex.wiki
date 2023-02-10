@@ -50,11 +50,18 @@ Can be used with weapon or drone blueprints. Equipment with these tags will prov
 
 Can be used with beam weapon blueprints. Rooms hit by the beam will be locked down.
 
-**Value:** `1`
+**Attributes:**
+* `chance` (optional) - If specified, each room the beam hits will have this chance to be locked down. If not specified, each room is guaranteed to be locked down.
 
-**Example:** A beam weapon with this tag will lock down rooms.
+**Children:**
+* `sound` (optional) - Will play this sound when a room is locked down. If no `sound`s are specified, no sound will play.
+
+**Example:** A beam weapon with this tag will have a 70% chance to lock down rooms it hits, playing the sound `lockdown1` or `lockdown2` when it does.
 ```xml
-<lockdownBeam>1</lockdownBeam>
+<lockdownBeam chance="7">
+    <sound>lockdown1</sound>
+    <sound>lockdown2</sound>
+</lockdownBeam>
 ```
 
 ***
