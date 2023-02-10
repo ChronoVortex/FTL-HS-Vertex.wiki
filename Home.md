@@ -46,6 +46,19 @@ Can be used with weapon or drone blueprints. Equipment with these tags will prov
 
 ***
 
+### `lockdownBeam`
+
+Can be used with beam weapon blueprints. Rooms hit by the beam will be locked down.
+
+**Value:** `1`
+
+**Example:** A beam weapon with this tag will lock down rooms.
+```xml
+<lockdownBeam>1</lockdownBeam>
+```
+
+***
+
 # LUA Utility Functions
 
 All utility functions belong to the `mods.vertexutil` table. To call them, use `mods.vertexutil.function_name(args)`.
