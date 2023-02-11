@@ -139,6 +139,19 @@ Gets a table of all rooms adjacent to the given room.
 
 ***
 
+### `get_room_at_location`
+
+Finds the ID of the room at a given location.
+
+**Parameters:**
+* `shipManager` - The `ShipManager` to search for the room.
+* `location` - The `Pointf` coordinates to search for the room
+* `includeWalls` - If `true`, room walls will be included in the search. If `false`, walls will be excluded.
+
+**Return:** The ID of the room found, or `-1` if no room was found.
+
+***
+
 ### `crew_data`
 
 Gets a table of persistent data for a given crew member.
