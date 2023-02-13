@@ -74,14 +74,15 @@ NOTE: The hacking effect applied by weapons does not reverse mind control, it on
 
 **Attributes:**
 * `duration` - How long the hack lasts.
+* `hitShieldDuration` (optional) - If defined, the shield system will be hacked for this long when the weapon hits the shield bubble.
 
 **Children:**
 * `shields`, `engines`, `oxygen`, `weapons`, `drones`, `medbay`, `pilot`, `sensors`, `doors`, `teleporter`, `cloaking`, `artillery`, `battery`, `clonebay`, `mind`, `hacking`, `temporal` (optional) - Override the base hack duration for this system with the given value.
 
-**Example:** A weapon with this tag will hack shields for 5 seconds, doors for 10 seconds or any other system it hits for 3 seconds.
+**Example:** If a weapon with this tag hits the shield bubble, it will hack shields for 4 seconds. If it hits the engine system, it will hack it for 3 seconds. If it hits the door system, it will hack it for 10 seconds. Any other system it hits will be hacked for 7 seconds.
 ```xml
-<hack duration="3">
-    <shields>5</shields>
+<hack duration="7" hitShieldDuration="4">
+    <engines>3</engines>
     <doors>10</doors>
 </hack>
 ```
