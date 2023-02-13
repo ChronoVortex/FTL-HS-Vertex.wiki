@@ -66,6 +66,28 @@ Can be used with beam weapon blueprints. Rooms hit by the beam will be locked do
 
 ***
 
+### `hack`
+
+Can be used with weapon blueprints. Rooms hit by the weapon will be hacked.
+
+NOTE: The hacking effect applied by weapons does not reverse mind control, it only stops it.
+
+**Attributes:**
+* `duration` - How long the hack lasts.
+
+**Children:**
+* `shields`, `engines`, `oxygen`, `weapons`, `drones`, `medbay`, `pilot`, `sensors`, `doors`, `teleporter`, `cloaking`, `artillery`, `battery`, `clonebay`, `mind`, `hacking`, `temporal` (optional) - Override the base hack duration for this system with the given value.
+
+**Example:** A weapon with this tag will hack shields for 5 seconds, doors for 10 seconds or any other system it hits for 3 seconds.
+```xml
+<hack duration="3">
+    <shields>5</shields>
+    <doors>10</doors>
+</hack>
+```
+
+***
+
 # LUA Utility Functions
 
 All utility functions belong to the `mods.vertexutil` table. To call them, use `mods.vertexutil.function_name(args)`.
