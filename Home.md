@@ -70,8 +70,6 @@ Can be used with beam weapon blueprints. Rooms hit by the beam will be locked do
 
 Can be used with weapon blueprints. Systems hit by the weapon will be hacked.
 
-NOTE: The hacking effect applied by weapons does not reverse mind control, it only stops it.
-
 **Attributes:**
 * `duration` - How long the hack lasts.
 * `hitShieldDuration` (optional) - If defined, the shield system will be hacked for this long when the weapon hits the shield bubble.
@@ -86,6 +84,8 @@ NOTE: The hacking effect applied by weapons does not reverse mind control, it on
     <doors>10</doors>
 </hack>
 ```
+
+**Additional Notes:** The hacking effect applied by weapons does not reverse mind control, it only stops it.
 
 ***
 
