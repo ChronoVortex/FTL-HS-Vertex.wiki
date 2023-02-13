@@ -68,7 +68,7 @@ Can be used with beam weapon blueprints. Rooms hit by the beam will be locked do
 
 ### `hack`
 
-Can be used with weapon blueprints. Rooms hit by the weapon will be hacked.
+Can be used with weapon blueprints. Systems hit by the weapon will be hacked.
 
 NOTE: The hacking effect applied by weapons does not reverse mind control, it only stops it.
 
