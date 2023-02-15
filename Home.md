@@ -89,6 +89,12 @@ Can be used with weapon blueprints. Systems hit by the weapon will be hacked.
 
 ***
 
+### `noPowerFix`
+
+Can be used with weapon blueprints. Weapons with `<noPowerFix/>` that use no power will fire correctly while no other weapons are powered.
+
+***
+
 # LUA Utility Functions
 
 All utility functions belong to the `mods.vertexutil` table. To call them, use `mods.vertexutil.function_name(args)`.
