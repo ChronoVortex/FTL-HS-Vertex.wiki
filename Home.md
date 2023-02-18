@@ -95,6 +95,12 @@ Can be used with weapon blueprints. Weapons with `<noPowerFix/>` that use no pow
 
 ***
 
+### `preignited`
+
+Can be used with weapon blueprints. Weapons with `<preignited/>` will charge to full on jump without needing a weapon pre-igniter.
+
+***
+
 # LUA Utility Functions
 
 All utility functions belong to the `mods.vertexutil` table. To call them, use `mods.vertexutil.function_name(args)`.
