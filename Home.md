@@ -26,7 +26,7 @@ Can be used with weapon or drone blueprints. Equipment with these tags will prov
 **Attributes:**
 * `effect` - The augment effect the equipment should provide. Refer to Hyperspace documentation for available augments.
 * `amount` - The amount of the given effect that will be provided.
-* `needsPower` - If `true`, the equipment must be powered to provide this effect. Otherwise it will provide the effect while equipped.
+* `needsPower` (optional) - If `true`, the equipment must be powered to provide this effect. Otherwise it will provide the effect while equipped. If not specified, will be `true` by default.
 
 **Example:** A weapon or drone with these tags will always increase shield recharge speed by 50% while equipped and improve weapon cooldown by 15% while powered.
 ```xml
