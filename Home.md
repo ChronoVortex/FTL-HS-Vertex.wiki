@@ -29,12 +29,12 @@ Can be used with weapon or drone blueprints. Equipment with these tags will prov
 * `needsPower` (optional) - If `true`, the equipment must be powered to provide this effect. Otherwise it will provide the effect while equipped. If not specified, will be `true` by default.
 * `nostack` (optional) - If `true`, this augment value will overwrite the existing augment value if it is greater. Otherwise it will be added to the existing augment value. If not specified, will be `false` by default.
 
-**Example:** A weapon or drone with these tags will always increase shield recharge speed by 50% while equipped, improve weapon cooldown by 15% while powered and set ammo replication chance to 70% if it isn't already higher while powered.
+**Example:** A weapon or drone with these tags will always increase shield recharge speed by 50% while equipped, improve weapon cooldown by 15% while powered and set ammo replication chance to 30% if it isn't already higher while powered.
 ```xml
 <augEffects>
     <augEffect effect="SHIELD_RECHARGE" amount="0.5" needsPower="false"/>
     <augEffect effect="AUTO_COOLDOWN" amount="0.15" needsPower="true"/>
-    <augEffect effect="EXPLOSIVE_REPLICATOR" amount="0.7" nostack="true"/>
+    <augEffect effect="EXPLOSIVE_REPLICATOR" amount="0.3" nostack="true"/>
 </augEffects>
 ```
 
