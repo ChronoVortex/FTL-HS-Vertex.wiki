@@ -37,9 +37,7 @@ Can be used with weapon or drone blueprints. Equipment with these tags will prov
 ```
 
 **Additional Notes:** The following augment effects do not function correctly with these tags.
-* `NANOBOT_DEFENSE_SYSTEM`
 * `FTL_JUMPER_GOOD`
-* `EXPLOSIVE_REPLICATOR`
 * `O2_MASKS`
 * `SLUG_GEL`
 * `FIRE_EXTINGUISHERS`
