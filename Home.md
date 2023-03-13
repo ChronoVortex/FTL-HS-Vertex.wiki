@@ -180,7 +180,7 @@ Finds the ID of the room at a given location.
 
 **Parameters:**
 * `shipManager` - The `ShipManager` to search for the room.
-* `location` - The `Pointf` coordinates to search for the room
+* `location` - The `Pointf` coordinates to search for the room.
 * `includeWalls` - If `true`, room walls will be included in the search. If `false`, walls will be excluded.
 
 **Return:** The ID of the room found, or `-1` if no room was found.
@@ -202,6 +202,18 @@ local crewmem = Hyperspace.ships.player.vCrewList[0]
 mods.vertexutil.crew_data(crewmem).arbitraryValue = 10
 local retrivedValue = mods.vertexutil.crew_data(crewmem).arbitraryValue
 ```
+
+***
+
+### `random_point_radius`
+
+Generate a random point within the radius of a given point.
+
+**Parameters:**
+* `origin` - The `Pointf` coordinates from which to generate a random point.
+* `radius` - The area around `origin` that the point can be generated in.
+
+**Return:** The random point generated as a `Pointf`.
 
 ***
 
