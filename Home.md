@@ -126,6 +126,17 @@ end
 
 ***
 
+### `table_copy_deep`
+
+Copies a LUA table and all nested data.
+
+**Parameters:**
+* `value` - The table to be copied.
+
+**Return:** Copy of `value`.
+
+***
+
 ### `under_mind_system`
 
 Checks if a crew member is being mind controlled by a ship's mind control system (NOT if being mind controlled by a weapon).
