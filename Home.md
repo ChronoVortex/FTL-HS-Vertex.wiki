@@ -104,7 +104,7 @@ Can be used with weapon blueprints. Weapons with `<preignited/>` will charge to 
 
 ### `particleEmitters`
 
-Can be used with weapon blueprints. Refer to the [Particle System](./wiki/Particle-System) page for details.
+Can be used with weapon blueprints. Refer to the [Particle System](./Particle-System) page for details.
 
 ***
 
