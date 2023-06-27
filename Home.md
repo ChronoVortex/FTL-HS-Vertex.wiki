@@ -102,6 +102,12 @@ Can be used with weapon blueprints. Weapons with `<preignited/>` will charge to 
 
 ***
 
+### `particleEmitters`
+
+Can be used with weapon blueprints. Refer to the [Particle System](./wiki/Particle-System) page for details.
+
+***
+
 # LUA Utility Functions
 
 All utility functions belong to the `mods.vertexutil` table. To call them, use `mods.vertexutil.function_name(args)`.
