@@ -48,13 +48,13 @@ This determines how your particles look and behave once created.
     * `max` - The maximum scale of the particle.
     * `increment` (optional) - The change in scale to apply to the particle every second.
 
-#### **Weapon Orientation Diagram:**
+#### **Weapon Orientation Diagram**
 
 These angles are relative to the orientation of the weapon. A particle with a `direction` of 90 degrees will always travel in the same direction as the weapon's projectile.
 
 ![part-ref](https://github.com/ChronoVortex/FTL-HS-Vertex/assets/33610911/5436ea4e-fea7-4866-8e9a-3e9e748ee8cd)
 
-#### **Example:**
+#### **Example**
 
 In this example, the emitter creating the particles has a `count` of 3 and an `x` and `y` value equal to the weapon's fire point.
 
@@ -100,11 +100,11 @@ This determines when, where and how many of your particles are created.
   * `ELLIPSE`
 * `w` and `h` (optional, required if `shape` is defined) - The width and height of the emitter area.
 
-#### **Emitter Area Diagram:**
+#### **Emitter Area Diagram**
 
 ![emit-area-ref](https://github.com/ChronoVortex/FTL-HS-Vertex/assets/33610911/ae5d13a9-68fd-4f69-8b5e-be8f03b7bca3)
 
-#### **Example:**
+#### **Example**
 
 ```xml
 <particleType name="part_explosion_missile1">
