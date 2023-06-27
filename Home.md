@@ -205,20 +205,21 @@ Finds the ID of the room at a given location.
 
 ***
 
-### `crew_data`
+### `userdata_table`
 
-Gets a table of persistent data for a given crew member.
+Gets a table of persistent data for a given userdata value.
 
 **Parameters:**
-* `crewmember` - The crew member to get the table for.
+* `userdata` - A userdata value with a `table` member (can be a `CrewMember`, `Projectile`, `ProjectileFactory`, `Room`, `ShipManager` or `ShipSystem`).
+* `tableName` - A unique identifier for the table. Should be complex enough to be different from any other identifier in your mod and in other mods.
 
-**Return:** The crew data table.
+**Return:** The userdata table.
 
 **Example:** Save an arbitrary data value to a player crew member and retrieve it.
 ```lua
 local crewmem = Hyperspace.ships.player.vCrewList[0]
-mods.vertexutil.crew_data(crewmem).arbitraryValue = 10
-local retrivedValue = mods.vertexutil.crew_data(crewmem).arbitraryValue
+mods.vertexutil.userdata_table(crewmem, "mods.thisModName.exampleTable").arbitraryValue = 10
+local retrivedValue = mods.vertexutil.userdata_table(crewmem, "mods.thisModName.exampleTable").arbitraryValue
 ```
 
 ***
