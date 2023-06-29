@@ -142,7 +142,7 @@ Once you've defined your particles in `animations.xml`, you can attach emitters 
                                                      weapon using the name tag. If you do so, any child tags
                                                      you define here will override the ones derived from the
                                                      particleEmitter in animations.xml -->
-        <!-- particleEmitters can hold unlimited particleEmitter children. -->
+        <!-- the particleEmitters tag can hold unlimited particleEmitter children. -->
     </particleEmitters>
 </weaponBlueprint>
 ```
