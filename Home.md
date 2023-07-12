@@ -110,7 +110,7 @@ Can be used with weapon blueprints. Weapons with `<stealth/>` won't impact the c
 
 ### `particleEmitters`
 
-Can be used with weapon blueprints. Refer to the [Particle System](./Particle-System) page for details.
+Can be used with non-beam weapon blueprints. Refer to the [Particle System](./Particle-System) page for details.
 
 ***
 
