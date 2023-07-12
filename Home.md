@@ -104,13 +104,13 @@ Can be used with weapon blueprints. Weapons with `<preignited/>` will charge to 
 
 ### `stealth`
 
-Can be used with weapon blueprints. Weapons with `<stealth/>` won't impact the cloak timer even if its ship has no Stealth Weapons.
+Can be used with non-beam weapon blueprints. Weapons with `<stealth/>` won't impact the cloak timer even if its ship has no Stealth Weapons.
 
 ***
 
 ### `particleEmitters`
 
-Can be used with non-beam weapon blueprints. Refer to the [Particle System](./Particle-System) page for details.
+Can be used with weapon blueprints. Refer to the [Particle System](./Particle-System) page for details.
 
 ***
 
