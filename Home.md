@@ -102,6 +102,12 @@ Can be used with weapon blueprints. Weapons with `<preignited/>` will charge to 
 
 ***
 
+### `stealth`
+
+Can be used with weapon blueprints. Weapons with `<stealth/>` won't impact the cloak timer even if its ship has no Stealth Weapons.
+
+***
+
 ### `particleEmitters`
 
 Can be used with weapon blueprints. Refer to the [Particle System](./Particle-System) page for details.
@@ -151,6 +157,17 @@ Checks if a crew member is being mind controlled by a ship's mind control system
 * `crewmem` - The crew member to check.
 
 **Return:** `true` if being mind controlled by a system, `false` if not.
+
+***
+
+### `resists_mind_control`
+
+Checks if a crew member is resistant to mind control.
+
+**Parameters:**
+* `crewmem` - The crew member to check.
+
+**Return:** `true` if the crew member is resistant to mind control, `false` if not.
 
 ***
 
@@ -221,6 +238,18 @@ local crewmem = Hyperspace.ships.player.vCrewList[0]
 mods.vertexutil.userdata_table(crewmem, "mods.thisModName.exampleTable").arbitraryValue = 10
 local retrivedValue = mods.vertexutil.userdata_table(crewmem, "mods.thisModName.exampleTable").arbitraryValue
 ```
+
+***
+
+### `is_first_shot`
+
+Check if a given weapon is currently on its first shot.
+
+**Parameters:**
+* `weapon` - The `ProjectileFactory` to check.
+* `afterFirstShot` (optional) - Should be `true` if this function is being called after the weapon has fired its first shot. `false` by default.
+
+**Return:** `true` if the weapon is on its first shot, `false` if not.
 
 ***
 
