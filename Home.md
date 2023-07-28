@@ -227,7 +227,7 @@ Finds the ID of the room at a given location.
 Gets a table of persistent data for a given userdata value.
 
 **Parameters:**
-* `userdata` - A userdata value with a `table` member (can be a `CrewMember`, `Projectile`, `ProjectileFactory`, `Room`, `ShipManager` or `ShipSystem`).
+* `userdata` - A userdata value with a `table` member (can be a `CrewMember`, `Projectile`, `ProjectileFactory`, `Room`, `ShipManager`, `ShipSystem` or `SpaceDrone`).
 * `tableName` - A unique identifier for the table. Should be complex enough to be different from any other identifier in your mod and in other mods.
 
 **Return:** The userdata table.
