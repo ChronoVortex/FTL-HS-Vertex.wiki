@@ -74,13 +74,15 @@ Can be used with weapon blueprints. Systems hit by the weapon will be hacked.
 **Attributes:**
 * `duration` - How long the hack lasts.
 * `hitShieldDuration` (optional) - If defined, the shield system will be hacked for this long when the weapon hits the shield bubble.
+* `immuneAfterHack` (optional) - If defined, the hacked system will be immune to hacking weapons for this long after the hack is completed.
 
 **Children:**
-* `shields`, `engines`, `oxygen`, `weapons`, `drones`, `medbay`, `pilot`, `sensors`, `doors`, `teleporter`, `cloaking`, `artillery`, `battery`, `clonebay`, `mind`, `hacking`, `temporal` (optional) - Override the base hack duration for this system with the given value.
+* `shields`, `engines`, `oxygen`, `weapons`, `drones`, `medbay`, `pilot`, `sensors`, `doors`, `teleporter`, `cloaking`, `artillery`, `battery`, `clonebay`, `mind`, `hacking`, `temporal` (optional) - Override the base hack duration for this system with the given value. Each system child can also have an `immuneAfterHack` attribute which overrides the base value.
 
-**Example:** If a weapon with this tag hits the shield bubble, it will hack shields for 4 seconds. If it hits the engine system, it will hack it for 3 seconds. If it hits the door system, it will hack it for 10 seconds. Any other system it hits will be hacked for 7 seconds.
+**Example:** If a weapon with this tag hits the shield bubble, it will hack shields for 4 seconds. If it hits the engine system, it will hack it for 3 seconds. If it hits the door system, it will hack it for 10 seconds. Any other system it hits will be hacked for 7 seconds. Once the hack is completed, the affected system will be immune to being hacked by weapons with this tag for 2 seconds (4 for the weapons system).
 ```xml
-<hack duration="7" hitShieldDuration="4">
+<hack duration="7" hitShieldDuration="4" immuneAfterHack="2">
+    <weapons immuneAfterHack="4">7</weapons>
     <engines>3</engines>
     <doors>10</doors>
 </hack>
