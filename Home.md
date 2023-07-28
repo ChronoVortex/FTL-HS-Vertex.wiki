@@ -88,7 +88,9 @@ Can be used with weapon blueprints. Systems hit by the weapon will be hacked.
 </hack>
 ```
 
-**Additional Notes:** The hacking effect applied by weapons does not reverse mind control, it only stops it.
+**Additional Notes:**
+* The hacking effect applied by weapons does not reverse mind control, it only stops it.
+* Weapons with this tag have no effect on systems with a hacking drone.
 
 ***
 
