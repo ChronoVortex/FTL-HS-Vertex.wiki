@@ -1,6 +1,6 @@
 This wiki outlines the new tags and LUA utility functions made available by Vertex.
 
-# Tags
+# Weapon and Drone Tags
 
 ### `mindControl`
 
@@ -115,6 +115,26 @@ Can be used with non-beam weapon blueprints. Weapons with `<stealth/>` won't imp
 ### `particleEmitters`
 
 Can be used with weapon blueprints. Refer to the [Particle System](./Particle-System) page for details.
+
+***
+
+# Other Tags
+
+## `shipBlueprint`
+
+### `mapImage`
+
+Can be used to set a custom map icon for a ship.
+
+**Value:** The name of the image to use for the icon. It should be in the `img/map` directory and have a second version with `_fuel` appended to the end of the name.
+
+**Attributes:**
+* `offset` (optional) - If specified, the icon will be drawn this many pixels further away from the beacon.
+
+**Example:** A ship with this tag will load its map icons from `img/map/map_icon_myship.png` and `img/map/map_icon_myship_fuel.png`. The icons will be drawn 5 pixels further a way from the beacon than normal.
+```xml
+<mapImage offset="5">map_icon_myship</mindControl>
+```
 
 ***
 
