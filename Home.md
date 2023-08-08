@@ -120,7 +120,7 @@ Can be used with weapon blueprints. Refer to the [Particle System](./Particle-Sy
 
 # Other Tags
 
-## `shipBlueprint`
+## `shipBlueprint` Tags
 
 ### `mapImage`
 
