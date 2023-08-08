@@ -133,7 +133,7 @@ Can be used to set a custom map icon for a ship.
 
 **Example:** A ship with this tag will load its map icons from `img/map/map_icon_myship.png` and `img/map/map_icon_myship_fuel.png`. The icons will be drawn 5 pixels further a way from the beacon than normal.
 ```xml
-<mapImage offset="5">map_icon_myship</mindControl>
+<mapImage offset="5">map_icon_myship</mapImage>
 ```
 
 ***
