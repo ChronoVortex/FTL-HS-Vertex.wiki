@@ -75,6 +75,7 @@ Can be used with weapon blueprints. Systems hit by the weapon will be hacked.
 * `duration` - How long the hack lasts.
 * `hitShieldDuration` (optional) - If defined, the shield system will be hacked for this long when the weapon hits the shield bubble.
 * `immuneAfterHack` (optional) - If defined, the hacked system will be immune to hacking weapons for this long after the hack is completed.
+* `boostHackingTimeAddition` (optional) - If defined, and if the weapon has a `boost` defined, the hack applied will be increased by this much time from the base duration for each level of boost.
 
 **Children:**
 * `shields`, `engines`, `oxygen`, `weapons`, `drones`, `medbay`, `pilot`, `sensors`, `doors`, `teleporter`, `cloaking`, `artillery`, `battery`, `clonebay`, `mind`, `hacking`, `temporal` (optional) - Override the base hack duration for this system with the given value. Each system child tag can also have an `immuneAfterHack` attribute which overrides the base value.
@@ -88,9 +89,20 @@ Can be used with weapon blueprints. Systems hit by the weapon will be hacked.
 </hack>
 ```
 
+**Example 2:** If a weapon with these tags hits a system, it will hack it for 6 seconds on the first shot, 8 seconds on the second shot, 10 seconds on the third shot, etcetera.
+```xml
+<boost>
+    <type>damage</type>
+    <amount>0.01</amount>
+    <count>5</count>
+</boost>
+<hack duration="6" boostHackingTimeAddition="2"/>
+```
+
 **Additional Notes:**
 * The hacking effect applied by weapons does not reverse mind control, it only stops it.
 * Weapons with this tag have no effect on systems with a hacking drone.
+* `boostHackingTimeAddition` only works correctly for `boost`s with a `count` greater than 1.
 
 ***
 
